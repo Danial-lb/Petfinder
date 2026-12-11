@@ -1,0 +1,16 @@
+Иллюстрации и шрифт PetFinder
+
+public/assets/hero-dog.webp
+Портрет золотистого ретривера, Unsplash. Кадрированная оптимизированная копия.
+Исходное изображение: https://images.unsplash.com/photo-1633722715463-d30f4f325e24
+Условия использования: https://unsplash.com/license
+
+public/assets/guide-cat.webp
+Фотография кошки, Cong H / Pexels. Оптимизированная копия.
+Страница фотографии: https://www.pexels.com/photo/1404819/
+Условия использования: https://www.pexels.com/license/
+
+public/assets/manrope.woff2
+Manrope, шрифт с изменяемой насыщенностью (200–800).
+Источник: https://github.com/google/fonts/tree/main/ofl/manrope
+Лицензия SIL Open Font License 1.1 включена в public/assets/Manrope-OFL.txt.
